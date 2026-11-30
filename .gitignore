@@ -1,0 +1,37 @@
+# Operating System Files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE & Code Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+nbproject/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+error_log
+
+# Environment & Credentials (if any created locally)
+.env
+.env.local
+.env.*.local
