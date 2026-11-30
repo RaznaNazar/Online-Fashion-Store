@@ -199,5 +199,3 @@ The database dump (`trendify.sql`) includes pre-populated admin and test user ac
 
 ---
 
-## 👥 Contributors
-Developed as an academic e-commerce development project by the Trendify development team.
